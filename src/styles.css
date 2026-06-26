@@ -67,13 +67,10 @@ textarea {
 }
 
 .brand img {
-  width: 58px;
-  height: 58px;
+  width: 115px;
+  height: 100px;
   flex: 0 0 auto;
-  border: 1px solid rgba(243, 201, 72, 0.28);
-  border-radius: 8px;
   object-fit: cover;
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
 }
 
 .brand-text {

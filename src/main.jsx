@@ -80,11 +80,11 @@ function Header() {
   return (
     <header className="site-header">
       <a className="brand" href="#home" aria-label="GIGFACTORY Entertainment home">
-        <img src="/assets/gig-logo-mark.png" alt="" aria-hidden="true" />
-        <span className="brand-text">
+        <img src="/assets/gig-logo.png" alt="" aria-hidden="true" />
+        {/* <span className="brand-text">
           <strong>GIGFACTORY</strong>
           <small>Entertainment</small>
-        </span>
+        </span> */}
       </a>
       <button
         className="menu-button"
@@ -232,11 +232,11 @@ function Contact() {
           help shape the right experience.
         </p>
         <div className="contact-list">
-          <a href="tel:+919876543210">
-            <Phone size={20} /> +91 98765 43210
+          <a href="tel:+917397392500">
+            <Phone size={20} /> +91 7397392500 / +91 7200042728
           </a>
-          <a href="mailto:info@gigfactoryentertainment.com">
-            <Mail size={20} /> info@gigfactoryentertainment.com
+          <a href="mailto:gigfactoryentertainment@gmail.com">
+            <Mail size={20} /> gigfactoryentertainment@gmail.com
           </a>
           <span>
             <MapPin size={20} /> Chennai, Tamil Nadu, India
@@ -294,10 +294,10 @@ function Footer() {
       </div>
       <div className="footer-social">
         <h3>Social Media</h3>
-        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+        <a href="https://www.instagram.com/gigfactory.entertainment?igsh=MTU0djRieWFqdXR4Mg%3D%3D&utm_source=qr" target="_blank" rel="noreferrer">
           <Instagram size={20} /> Instagram
         </a>
-        <a href="https://www.facebook.com/" target="_blank" rel="noreferrer">
+        <a href="https://www.facebook.com/share/18ikQf5Uw2/?mibextid=wwXIfr" target="_blank" rel="noreferrer">
           <Facebook size={20} /> Facebook
         </a>
         <a href="https://www.youtube.com/" target="_blank" rel="noreferrer">
